@@ -13,14 +13,21 @@
     <h3>UA-WAM: Unified Action Representation For World Action Model</h3>
     <p class="publication-authors">Dong Fang, Youjun Wu, Feixuan Huang, Yuxiang Gao, <strong>Rui Zhang</strong>, Yunlong Wang, Yuanxin Zhong</p>
     <p>UA-WAM uses UniDexTok to give a world action model a common representation of hand state. Across eight manipulation tasks on three robot hands, it achieved 61.25% success, compared with 53.33% for OpenWAM-α.</p>
-    <p class="publication-links"><a href="https://arxiv.org/abs/2612.03374">arXiv:2612.03374</a><a href="https://arxiv.org/pdf/2612.03374" aria-label="UA-WAM PDF">PDF</a></p>
+    <p class="publication-links">
+      <a href="https://arxiv.org/abs/2612.03374">arXiv:2612.03374</a>
+      <a href="https://arxiv.org/pdf/2612.03374" aria-label="UA-WAM PDF">PDF</a>
+    </p>
   </article>
   <article id="unidextok">
     <p class="publication-venue">arXiv preprint · June 2026</p>
     <h3>UniDexTok: A Unified Dexterous Hand Tokenizer from Real Data</h3>
     <p class="publication-authors">Dong Fang, Youjun Wu, Yuanxin Zhong, <strong>Rui Zhang</strong>, Yunlong Wang, Xiaosong Jia, Yu-Gang Jiang</p>
     <p>UniDexTok maps different hands into a shared 22-dimensional joint space. On the previously unseen Inspire RH56E2 hand, fine-tuning on 4,528 frames (6.2% of its dataset) reduced reconstruction error for all six active joints.</p>
-    <p class="publication-links"><a href="https://arxiv.org/abs/2606.10683">arXiv:2606.10683</a><a href="https://arxiv.org/pdf/2606.10683" aria-label="UniDexTok PDF">PDF</a><a href="https://www.rimbot.com/en/research/unidextok-udhm/">Rimbot project overview</a></p>
+    <p class="publication-links">
+      <a href="https://arxiv.org/abs/2606.10683">arXiv:2606.10683</a>
+      <a href="https://arxiv.org/pdf/2606.10683" aria-label="UniDexTok PDF">PDF</a>
+      <a href="https://www.rimbot.com/en/research/unidextok-udhm/">Rimbot project overview</a>
+    </p>
   </article>
   <article>
     <p class="eyebrow">Personal project</p>
