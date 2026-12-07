@@ -71,4 +71,5 @@
 <div class="text-outcomes">
   <div><span class="eyebrow">05 · StarVLA</span><strong>93.1% success</strong><p>Separated the binary gripper decision from the continuous flow-matching head and deployed the policy with 20 Hz asynchronous control.</p></div>
   <div><span class="eyebrow">06 · data systems</span><strong>800 FPS processing</strong><p>Built the reconstruction and mask pipeline with cycle-consistency IoU above 98% on 3 × NVIDIA H20.</p></div>
+  <div><span class="eyebrow">OpenVLA drawer manipulation</span><strong>72% success</strong><p>Fine-tuned OpenVLA-7B with LoRA on 128 real-robot trajectories and deployed it on a Unitree Go2 + D1 for a fixed-scene drawer task.</p></div>
 </div>

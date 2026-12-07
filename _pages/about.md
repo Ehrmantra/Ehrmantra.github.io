@@ -18,6 +18,8 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 {% include_relative includes/intro.md %}
 
+{% include_relative includes/pub.md %}
+
 {% include_relative includes/demos.md %}
 
 {% include_relative includes/news.md %}
@@ -25,7 +27,5 @@ redirect_from:
 {% include_relative includes/approach.md %}
 
 {% include_relative includes/tooling.md %}
-
-{% include_relative includes/pub.md %}
 
 {% include_relative includes/honors.md %}

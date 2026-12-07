@@ -200,7 +200,6 @@ h1:before, .anchor:before {
 .metric-card,
 .work-card,
 .method-card,
-.research-list article,
 .education-grid article,
 .text-outcomes > div {
     padding: 1.15em;
@@ -268,7 +267,6 @@ h1:before, .anchor:before {
 
 .work-card h3,
 .method-card h3,
-.research-list h3,
 .education-grid h3,
 .timeline-item h3 {
     margin: .25em 0 .35em;
@@ -278,7 +276,6 @@ h1:before, .anchor:before {
 
 .work-card p,
 .method-card p,
-.research-list p,
 .education-grid p,
 .timeline-item p,
 .text-outcomes p {
@@ -337,35 +334,33 @@ h1:before, .anchor:before {
     text-transform: none;
 }
 
-#research {
+#publications {
     scroll-margin-top: 2rem;
 }
 
-.research-list {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1em;
-    margin-bottom: 1.8em;
-}
-
-.research-list article[id] {
+#research,
+.publication-list li {
     scroll-margin-top: 4rem;
 }
 
-.publication-venue,
-.publication-authors {
+.publication-list {
+    margin: .6em 0 .7em;
+    padding-inline-start: 1.35em;
+}
+
+.publication-list li {
+    margin-bottom: .55em;
+    line-height: 1.55;
+}
+
+.paper-summaries summary {
+    width: fit-content;
     color: #435d70;
+    cursor: pointer;
 }
 
-.publication-venue {
-    font-weight: 600;
-}
-
-.research-list .publication-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .35em 1.15em;
-    margin: .65em 0 0;
+.paper-summaries p {
+    margin: .5em 0;
 }
 
 .education-grid article span,
@@ -401,6 +396,12 @@ h1:before, .anchor:before {
 .tooling-points strong,
 .tooling-points span {
     display: block;
+}
+
+@media (min-width: 901px) {
+    .text-outcomes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 900px) {
