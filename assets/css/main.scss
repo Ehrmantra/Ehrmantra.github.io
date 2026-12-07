@@ -337,11 +337,35 @@ h1:before, .anchor:before {
     text-transform: none;
 }
 
+#research {
+    scroll-margin-top: 2rem;
+}
+
 .research-list {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 1em;
     margin-bottom: 1.8em;
+}
+
+.research-list article[id] {
+    scroll-margin-top: 4rem;
+}
+
+.publication-venue,
+.publication-authors {
+    color: #435d70;
+}
+
+.publication-venue {
+    font-weight: 600;
+}
+
+.research-list .publication-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35em 1.15em;
+    margin: .65em 0 0;
 }
 
 .education-grid article span,
@@ -381,7 +405,6 @@ h1:before, .anchor:before {
 
 @media (max-width: 900px) {
     .metric-grid,
-    .research-list,
     .method-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -399,7 +422,6 @@ h1:before, .anchor:before {
     .metric-grid,
     .work-grid,
     .method-grid,
-    .research-list,
     .education-grid,
     .text-outcomes {
         grid-template-columns: 1fr;
